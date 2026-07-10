@@ -16,5 +16,8 @@
     "mochawesome": "^1.5.5",
     "mochawesome-report-generator": "^6.3.2",
     "supertest": "^7.2.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
   }
 }
