@@ -10,8 +10,7 @@ describe('Login', () => {
                     'username': 'julio.lima',
                     'senha': '123456'
                 })
-            
-                
+              
             expect(response.status).to.equal(200)
             expect(response.body.token).to.be.a('string')
             
